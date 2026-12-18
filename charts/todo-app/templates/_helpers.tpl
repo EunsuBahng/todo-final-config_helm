@@ -24,7 +24,7 @@ helm.sh/chart: {{ printf "%s-%s" .Chart.Name .Chart.Version }}
 
 {{/* 이미지: 태그가 비었거나 latest 면 렌더링 단계에서 실패시킨다 */}}
 {{- define "todo-app.image" -}}
-{{- $tag := required "image.tag 를 values-<env>.yaml 에 "<커밋 SHA>@sha256:..." 로 지정하세요" .Values.image.tag -}}
+{{- $tag := required "image.tag 를 values-<env>.yaml 에 커밋SHA@sha256 digest 로 지정하세요" .Values.image.tag -}}
 {{- if eq (toString $tag) "latest" -}}
 {{- fail "image.tag 에 latest 는 쓸 수 없습니다 — 커밋 SHA 를 쓰세요" -}}
 {{- end -}}
