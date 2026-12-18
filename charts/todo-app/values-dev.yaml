@@ -3,4 +3,4 @@ environment: dev
 
 image:
   repository: asia-northeast3-docker.pkg.dev/project-48fbd952-3e85-4b65-8d5/eunsubahng-repo/todo-gemini-agent-final
-  tag: "final-20211733@sha256:226cb9e3144eb52939274ca9a6f512849dcd276b5e3afb1d446fc77fb292c9b1"   # 문제 6 에서 "<커밋 SHA>@sha256:..." (5-2 의 AR 이미지) 로 교체
+  tag: "645c0d6d1fafb7a55bf79f1d58706bb701b5e258@sha256:c33bc01a6ee2991b5df09cb823170801660c17b36735cfb1c4bfa54443f9c865"
